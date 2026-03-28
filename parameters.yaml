@@ -1,0 +1,11 @@
+supermariobros:
+  env_id: SuperMarioBros-1-1-v0
+  epsilon_init: 0.7
+  epsilon_min: 0.05
+  epsilon_decay: 0.9995
+  replay_memory_size: 50000 
+  mini_batch_size: 32
+  network_sync_rate: 1000
+  alpha: 0.00025
+  gamma: 0.99
+  reward_threshold: 100
